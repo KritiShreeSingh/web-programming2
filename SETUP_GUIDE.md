@@ -95,7 +95,7 @@ You need two things installed before running the project:
    ```
 5. Open your browser and visit:
    ```
-   http://localhost:8080/SpringMvcHelloWorld/hello
+  http://localhost:8080/SpringMvcHelloWorld/hello 
    http://localhost:8080/SpringMvcHelloWorld/hello?name=Abiral
    ```
 6. To stop: `./run.sh stop`

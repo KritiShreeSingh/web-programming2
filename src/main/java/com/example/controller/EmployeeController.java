@@ -15,12 +15,14 @@ public class EmployeeController {
     @Autowired
     private EmployeeService employeeService;
 
-    @GetMapping("/register")
+    // Changed from /register to /employee/register
+    // to avoid conflict with SignUpController's /register
+    @GetMapping("/employee/register")
     public String showRegistrationForm() {
         return "employeeForm";
     }
 
-    @PostMapping("/register")
+    @PostMapping("/employee/register")
     public String registerEmployee(
             @RequestParam("name") String name,
             @RequestParam("email") String email,
