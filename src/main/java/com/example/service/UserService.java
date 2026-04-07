@@ -1,83 +1,99 @@
 package com.example.service;
 
+import com.example.dao.UserDAO;
+import com.example.dto.UserDTO;
 import com.example.model.User;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.stereotype.Service;
+
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Service layer between Controller and DAO.
+ * 
+ * Simplified to include just name, username, email, and password.
+ */
+@Service
 public class UserService {
 
-    // In-memory user store (replace with database in production)
-    private static List<User> users = new ArrayList<>();
-    private static int nextId = 1;
+    private static final Logger logger = LoggerFactory.getLogger(UserService.class);
 
-    /**
-     * Register a new user.
-     * Returns null if username or email already exists.
-     */
-    public User registerUser(User user) {
-        // Check for duplicate username
-        for (User u : users) {
-            if (u.getUsername().equalsIgnoreCase(user.getUsername())) {
-                return null; // username taken
-            }
-            if (u.getEmail().equalsIgnoreCase(user.getEmail())) {
-                return null; // email taken
-            }
-        }
-        user.setId(nextId++);
-        users.add(user);
-        return user;
+    private final UserDAO userDAO;
+
+    public UserService(UserDAO userDAO) {
+        this.userDAO = userDAO;
     }
 
     /**
-     * Authenticate a user by username and password.
-     * Returns the User object if valid, null otherwise.
+     * Registers a new user.
+     */
+    public User registerUser(String name, String username, String email, String password) {
+        logger.info("Registering user: username={}, email={}, name={}", username, email, name);
+
+        if (userDAO.findByUsername(username) != null) {
+            logger.warn("Registration failed — username '{}' already taken", username);
+            return null;
+        }
+        if (userDAO.findByEmail(email) != null) {
+            logger.warn("Registration failed — email '{}' already registered", email);
+            return null;
+        }
+
+        UserDTO dto = new UserDTO(name, username, email, password);
+        UserDTO saved = userDAO.save(dto);
+        logger.info("User registered successfully with id: {}", saved.getId());
+        return toUser(saved);
+    }
+
+    /**
+     * Authenticates a user.
      */
     public User loginUser(String username, String password) {
-        for (User u : users) {
-            if (u.getUsername().equalsIgnoreCase(username)
-                    && u.getPassword().equals(password)) {
-                return u;
-            }
+        UserDTO dto = userDAO.findByUsername(username);
+        if (dto == null || !dto.getPassword().equals(password)) {
+            logger.warn("Login failed for username: {}", username);
+            return null;
         }
-        return null;
+        logger.info("User logged in: id={}, username={}", dto.getId(), username);
+        return toUser(dto);
     }
 
-    /**
-     * Find user by username.
-     */
-    public User findByUsername(String username) {
-        for (User u : users) {
-            if (u.getUsername().equalsIgnoreCase(username)) {
-                return u;
-            }
-        }
-        return null;
-    }
-
-    /**
-     * Check if a username is already taken.
-     */
-    public boolean isUsernameTaken(String username) {
-        return findByUsername(username) != null;
-    }
-
-    /**
-     * Check if an email is already registered.
-     */
-    public boolean isEmailTaken(String email) {
-        for (User u : users) {
-            if (u.getEmail().equalsIgnoreCase(email)) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    /**
-     * Get all registered users.
-     */
     public List<User> getAllUsers() {
+        List<UserDTO> dtos = userDAO.findAll();
+        List<User> users = new ArrayList<>();
+        for (UserDTO dto : dtos) users.add(toUser(dto));
         return users;
+    }
+
+    public User getUserById(Long id) {
+        UserDTO dto = userDAO.findById(id);
+        return (dto != null) ? toUser(dto) : null;
+    }
+
+    public User updateUser(Long id, User updated) {
+        UserDTO dto = new UserDTO(updated.getName(), updated.getUsername(), updated.getEmail(), updated.getPassword());
+        UserDTO result = userDAO.update(id, dto);
+        return (result != null) ? toUser(result) : null;
+    }
+
+    public boolean deleteUser(Long id) {
+        return userDAO.delete(id);
+    }
+
+    public boolean isUsernameTaken(String username) {
+        return userDAO.findByUsername(username) != null;
+    }
+
+    public boolean isEmailTaken(String email) {
+        return userDAO.findByEmail(email) != null;
+    }
+
+    /** Helper to convert DTO to Model. */
+    private User toUser(UserDTO dto) {
+        User u = new User(dto.getName(), dto.getUsername(), dto.getEmail(), dto.getPassword());
+        u.setId(dto.getId());
+        return u;
     }
 }

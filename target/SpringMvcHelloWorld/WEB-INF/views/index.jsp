@@ -110,7 +110,7 @@
                         <i class="far fa-user"></i>
                         <c:if test="${not empty sessionScope.loggedInUser}">
                             <span class="ms-1" style="font-size:.78rem;font-weight:600;">
-                                ${sessionScope.loggedInUser.firstName}
+                                ${sessionScope.loggedInUser.name}
                             </span>
                         </c:if>
                     </button>
@@ -150,7 +150,7 @@
                                     </a>
                                 </li>
                                 <li>
-                                    <a class="dropdown-item" href="${pageContext.request.contextPath}/register">
+                                    <a class="dropdown-item" href="${pageContext.request.contextPath}/user/register">
                                         <i class="fas fa-user-plus me-2 text-muted"></i>Register
                                     </a>
                                 </li>
@@ -176,7 +176,7 @@
 
                 <!-- ── Quick-access Register button (visible when logged out) ── -->
                 <c:if test="${empty sessionScope.loggedInUser}">
-                    <a href="${pageContext.request.contextPath}/register"
+                    <a href="${pageContext.request.contextPath}/user/register"
                        class="btn btn-dark btn-sm px-3 ms-1 d-none d-lg-inline-block"
                        style="border-radius:6px;font-size:.78rem;letter-spacing:.5px;">
                         Register
@@ -253,7 +253,7 @@
                class="btn btn-light btn-lg px-4 fw-semibold shadow">
                 <i class="fas fa-sign-in-alt me-2"></i>Sign In
             </a>
-            <a href="${pageContext.request.contextPath}/register"
+            <a href="${pageContext.request.contextPath}/user/register"
                class="btn btn-dark btn-lg px-4 fw-semibold shadow">
                 <i class="fas fa-user-plus me-2"></i>Register
             </a>
@@ -266,7 +266,7 @@
              style="position:absolute;bottom:40px;right:40px;z-index:10;">
             <div class="bg-dark text-white rounded-3 px-4 py-3 shadow" style="font-size:.9rem;">
                 <i class="fas fa-user-circle me-2"></i>
-                Welcome back, <strong>${sessionScope.loggedInUser.firstName}</strong>!
+                Welcome back, <strong>${sessionScope.loggedInUser.name}</strong>!
                 &nbsp;
                 <a href="${pageContext.request.contextPath}/signout"
                    class="text-warning text-decoration-none ms-2" style="font-size:.8rem;">
@@ -695,7 +695,7 @@
                                class="text-muted text-decoration-none">Sign In</a>
                         </li>
                         <li class="mb-2">
-                            <a href="${pageContext.request.contextPath}/register"
+                            <a href="${pageContext.request.contextPath}/user/register"
                                class="text-muted text-decoration-none">Register</a>
                         </li>
                     </c:if>
