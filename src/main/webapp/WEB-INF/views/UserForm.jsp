@@ -38,7 +38,7 @@
         <div class="alert alert-danger">
             ${error}
             <c:if test="${alreadyRegistered}">
-                <br><a href="${pageContext.request.contextPath}/user/login" class="alert-link">→ Please click here to login</a>
+                <br><a href="${pageContext.request.contextPath}/signin" class="alert-link">→ Please click here to login</a>
             </c:if>
         </div>
     </c:if>
@@ -76,7 +76,7 @@
     </form>
 
     <div class="footer-note">
-        Already have an account? <a href="${pageContext.request.contextPath}/user/login">Log In</a>
+        Already have an account? <a href="${pageContext.request.contextPath}/signin">Log In</a>
     </div>
 </div>
 

@@ -136,7 +136,7 @@
                                 </li>
                                 <li><hr class="dropdown-divider"></li>
                                 <li>
-                                    <a class="dropdown-item text-danger" href="${pageContext.request.contextPath}/signout">
+                                    <a class="dropdown-item text-danger" href="${pageContext.request.contextPath}/logout">
                                         <i class="fas fa-sign-out-alt me-2"></i>Sign Out
                                     </a>
                                 </li>
@@ -268,7 +268,7 @@
                 <i class="fas fa-user-circle me-2"></i>
                 Welcome back, <strong>${sessionScope.loggedInUser.name}</strong>!
                 &nbsp;
-                <a href="${pageContext.request.contextPath}/signout"
+                <a href="${pageContext.request.contextPath}/logout"
                    class="text-warning text-decoration-none ms-2" style="font-size:.8rem;">
                     Sign Out
                 </a>
@@ -701,7 +701,7 @@
                     </c:if>
                     <c:if test="${not empty sessionScope.loggedInUser}">
                         <li class="mb-2">
-                            <a href="${pageContext.request.contextPath}/signout"
+                            <a href="${pageContext.request.contextPath}/logout"
                                class="text-muted text-decoration-none">Sign Out</a>
                         </li>
                     </c:if>

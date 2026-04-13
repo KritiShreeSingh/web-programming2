@@ -191,11 +191,17 @@
     <h1 class="card-title">Welcome Back!</h1>
     <p class="card-subtitle">Login to access your account</p>
 
-    <!-- Info (after registration redirect) -->
+    <!-- Info (after registration redirect or logout) -->
     <c:if test="${not empty info}">
         <div class="alert-box alert-success">
             <i class="fas fa-check-circle"></i>
             ${info}
+        </div>
+    </c:if>
+    <c:if test="${param.loggedOut}">
+        <div class="alert-box alert-info">
+            <i class="fas fa-info-circle"></i>
+            You have been logged out successfully.
         </div>
     </c:if>
 
@@ -212,7 +218,7 @@
     </c:if>
 
     <!-- Login Form -->
-    <form action="${pageContext.request.contextPath}/user/login" method="POST" id="loginForm">
+    <form action="${pageContext.request.contextPath}/signin" method="POST" id="loginForm">
 
         <!-- Username -->
         <div class="form-group">
