@@ -10,22 +10,25 @@ public class UserDTO {
     private String username;
     private String email;
     private String password;
+    private String role; // Added role field
 
     public UserDTO() {}
 
-    public UserDTO(String name, String username, String email, String password) {
+    public UserDTO(String name, String username, String email, String password, String role) {
         this.name     = name;
         this.username = username;
         this.email    = email;
         this.password = password;
+        this.role     = role != null ? role : "USER";
     }
 
-    public UserDTO(Long id, String name, String username, String email, String password) {
+    public UserDTO(Long id, String name, String username, String email, String password, String role) {
         this.id       = id;
         this.name     = name;
         this.username = username;
         this.email    = email;
         this.password = password;
+        this.role     = role != null ? role : "USER";
     }
 
     // Getters and Setters
@@ -44,8 +47,11 @@ public class UserDTO {
     public String getPassword() { return password; }
     public void setPassword(String password) { this.password = password; }
 
+    public String getRole() { return role; }
+    public void setRole(String role) { this.role = role; }
+
     @Override
     public String toString() {
-        return "UserDTO{id=" + id + ", name='" + name + "', username='" + username + "', email='" + email + "'}";
+        return "UserDTO{id=" + id + ", name='" + name + "', username='" + username + "', email='" + email + "', role='" + role + "'}";
     }
 }

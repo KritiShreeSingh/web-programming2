@@ -1,0 +1,4 @@
+RUN	com.example.gatling.ApiSimulation	apisimulation	1777185381907	 	3.10.5
+USER	API Status Check	START	1777185382725
+REQUEST		Get Status	1777185382719	1777185382833	KO	status.find.is(200), but actually found 404
+USER	API Status Check	END	1777185382857

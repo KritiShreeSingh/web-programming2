@@ -53,8 +53,13 @@ public class UserController {
             String token = jwtUtil.generateToken(username);
             session.setAttribute("jwtToken", token);
             
-            logger.info("User logged in successfully: {}", username);
-            return "redirect:/register"; // Redirect to the protected employee form
+            logger.info("User logged in successfully: {} with role {}", username, loggedIn.getRole());
+            
+            // Redirect based on role
+            if ("ADMIN".equals(loggedIn.getRole())) {
+                return "redirect:/admin/dashboard";
+            }
+            return "redirect:/home"; // Redirect to the home page (products view)
         }
 
         logger.warn("Login failed for user: {}", username);

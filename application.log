@@ -185,3 +185,270 @@
 2026-04-19 10:07:08 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
 2026-04-19 10:07:08 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
 2026-04-19 10:21:47 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 07:45:27 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-20 07:46:13 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-20 07:46:14 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-20 07:46:16 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-20 07:46:16 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-20 07:46:16 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-20 07:46:16 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-20 07:46:25 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@2a83cade has finished injecting
+2026-04-20 07:46:25 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-20 07:46:26 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-20 07:46:26 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-20 07:46:26 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-20 07:46:26 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-20 07:46:26 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Hp\Downloads\SpringMvcHelloWorld 1\SpringMvcHelloWorld 1\target\gatling\employeeformsimulation-20260420020116031\simulation.log) from employeeformsimulation-20260420020116031
+2026-04-20 07:46:26 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-20 07:46:26 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 53 lines
+2026-04-20 07:46:26 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-20 07:46:27 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
+2026-04-25 23:47:59 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-25 23:47:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 3 ms
+2026-04-25 23:47:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:47:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:47:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:47:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:47:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:47:59 [main] INFO  c.example.controller.ApiController - Fetching all products via API
+2026-04-25 23:48:28 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-25 23:48:29 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 4 ms
+2026-04-25 23:48:29 [main] INFO  c.example.controller.ApiController - Fetching products in category: Electronics via API
+2026-04-25 23:48:29 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:48:29 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-25 23:48:29 [main] WARN  c.example.controller.ApiController - Product with ID: 1 not found
+2026-04-25 23:48:29 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:48:29 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-25 23:48:29 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:48:29 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:48:29 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:48:29 [main] INFO  c.example.controller.ApiController - Fetching all products via API
+2026-04-25 23:55:32 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-25 23:55:32 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:55:32 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:55:32 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-04-25 23:55:33 [main] INFO  c.example.controller.ApiController - Fetching products in category: Electronics via API
+2026-04-25 23:55:33 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:55:33 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:55:33 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:55:33 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-25 23:55:33 [main] WARN  c.example.controller.ApiController - Product with ID: 1 not found
+2026-04-25 23:55:33 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:55:33 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:55:33 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:55:33 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-25 23:55:33 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:55:33 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:55:33 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-25 23:55:33 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:55:33 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:55:33 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:55:33 [main] INFO  c.example.controller.ApiController - Fetching all products via API
+2026-04-25 23:58:34 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-25 23:58:34 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:58:34 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:58:34 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-04-25 23:58:35 [main] INFO  c.example.controller.ApiController - Fetching products in category: Electronics via API
+2026-04-25 23:58:35 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:58:35 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:58:35 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:58:35 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-25 23:58:35 [main] WARN  c.example.controller.ApiController - Product with ID: 1 not found
+2026-04-25 23:58:35 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:58:35 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:58:35 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-25 23:58:35 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-25 23:58:35 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:58:35 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:58:35 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:58:35 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-25 23:58:35 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-25 23:58:35 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-25 23:58:35 [main] INFO  c.example.controller.ApiController - Fetching all products via API
+2026-04-26 00:04:10 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-26 00:04:11 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:04:11 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:04:11 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 9 ms
+2026-04-26 00:04:11 [main] INFO  c.example.controller.ApiController - Fetching products in category: Electronics via API
+2026-04-26 00:04:11 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:04:11 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:04:11 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 00:04:11 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-26 00:04:11 [main] WARN  c.example.controller.ApiController - Product with ID: 1 not found
+2026-04-26 00:04:12 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:04:12 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:04:12 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-26 00:04:12 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-26 00:04:12 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:04:12 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:04:12 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-26 00:04:12 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:04:12 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:04:12 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-26 00:04:12 [main] INFO  c.example.controller.ApiController - Fetching all products via API
+2026-04-26 00:09:18 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-26 00:09:19 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-26 00:09:21 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-26 00:09:21 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-26 00:09:21 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-26 00:09:21 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-26 00:09:21 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@26a3b7f5 has finished injecting
+2026-04-26 00:09:21 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-26 00:09:22 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.core.controller.inject.Injector - All users of scenario API Status Check are stopped
+2026-04-26 00:09:22 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-26 00:09:22 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-26 00:09:22 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-26 00:09:22 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Hp\Downloads\SpringMvcHelloWorld 1\SpringMvcHelloWorld 1\target\gatling\apisimulation-20260425182421019\simulation.log) from apisimulation-20260425182421019
+2026-04-26 00:09:22 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-26 00:09:22 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 4 lines
+2026-04-26 00:09:22 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-26 00:09:22 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 4 lines
+2026-04-26 00:09:48 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-26 00:09:48 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@7bfc46fd has finished injecting
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - All users of scenario API Status Check are stopped
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-26 00:09:50 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-26 00:09:50 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Hp\Downloads\SpringMvcHelloWorld 1\SpringMvcHelloWorld 1\target\gatling\apisimulation-20260425182450068\simulation.log) from apisimulation-20260425182450068
+2026-04-26 00:09:50 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-26 00:09:50 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 4 lines
+2026-04-26 00:09:50 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-26 00:09:50 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 4 lines
+2026-04-26 00:10:42 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-26 00:10:43 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-26 00:10:43 [main] INFO  c.example.controller.ApiController - Fetching products in category: Electronics via API
+2026-04-26 00:10:43 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 00:10:43 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-26 00:10:43 [main] WARN  c.example.controller.ApiController - Product with ID: 1 not found
+2026-04-26 00:10:43 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 00:10:43 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-26 00:10:43 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 00:10:43 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 00:10:43 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 00:10:43 [main] INFO  c.example.controller.ApiController - Fetching all products via API
+2026-04-26 00:10:53 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-26 00:10:54 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@37cd535 has finished injecting
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - All users of scenario API Status Check are stopped
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-26 00:10:55 [GatlingSystem-akka.actor.default-dispatcher-9] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-26 00:10:55 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Hp\Downloads\SpringMvcHelloWorld 1\SpringMvcHelloWorld 1\target\gatling\apisimulation-20260425182555393\simulation.log) from apisimulation-20260425182555393
+2026-04-26 00:10:55 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-26 00:10:55 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 4 lines
+2026-04-26 00:10:55 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-26 00:10:55 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 4 lines
+2026-04-26 11:48:24 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-26 11:48:25 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 3 ms
+2026-04-26 11:48:25 [main] INFO  c.example.controller.ApiController - Fetching products in category: Electronics via API
+2026-04-26 11:48:25 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 11:48:25 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-26 11:48:25 [main] WARN  c.example.controller.ApiController - Product with ID: 1 not found
+2026-04-26 11:48:25 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-04-26 11:48:25 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-26 11:48:25 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 11:48:25 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 11:48:25 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 11:48:25 [main] INFO  c.example.controller.ApiController - Fetching all products via API
+2026-04-26 11:52:05 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-26 11:52:06 [GatlingSystem-akka.actor.default-dispatcher-6] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-26 11:52:09 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-26 11:52:09 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-26 11:52:09 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-26 11:52:09 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-26 11:52:09 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@44bf0756 has finished injecting
+2026-04-26 11:52:09 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-26 11:52:10 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All users of scenario API Status Check are stopped
+2026-04-26 11:52:10 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-26 11:52:10 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-26 11:52:10 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-26 11:52:10 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Hp\Downloads\SpringMvcHelloWorld 1\SpringMvcHelloWorld 1\target\gatling\apisimulation-20260426060708913\simulation.log) from apisimulation-20260426060708913
+2026-04-26 11:52:10 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-26 11:52:10 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 4 lines
+2026-04-26 11:52:10 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-26 11:52:10 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 4 lines
+2026-04-26 12:20:58 [main] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-26 12:20:58 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 12:20:58 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 12:20:58 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-04-26 12:20:59 [main] INFO  c.example.controller.ApiController - Fetching products in category: Electronics via API
+2026-04-26 12:20:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 12:20:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 12:20:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 12:20:59 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-26 12:20:59 [main] WARN  c.example.controller.ApiController - Product with ID: 1 not found
+2026-04-26 12:20:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 12:20:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 12:20:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-04-26 12:20:59 [main] INFO  c.example.controller.ApiController - Fetching product with ID: 1 via API
+2026-04-26 12:20:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 12:20:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 12:20:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 12:20:59 [main] INFO  o.s.mock.web.MockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-04-26 12:20:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-04-26 12:20:59 [main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-04-26 12:20:59 [main] INFO  c.example.controller.ApiController - Fetching all products via API
+2026-04-26 12:21:19 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-26 12:21:20 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@4533e4ea has finished injecting
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All users of scenario API Status Check are stopped
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+2026-04-26 12:21:22 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+2026-04-26 12:21:22 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\Hp\Downloads\SpringMvcHelloWorld 1\SpringMvcHelloWorld 1\target\gatling\apisimulation-20260426063621907\simulation.log) from apisimulation-20260426063621907
+2026-04-26 12:21:22 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-26 12:21:22 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 4 lines
+2026-04-26 12:21:23 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-26 12:21:23 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 4 lines

@@ -129,6 +129,13 @@
                                         <i class="fas fa-user me-2 text-muted"></i>My Account
                                     </a>
                                 </li>
+                                <c:if test="${sessionScope.loggedInUser.role == 'ADMIN'}">
+                                    <li>
+                                        <a class="dropdown-item" href="${pageContext.request.contextPath}/admin/dashboard">
+                                            <i class="fas fa-tachometer-alt me-2 text-muted"></i>Admin Dashboard
+                                        </a>
+                                    </li>
+                                </c:if>
                                 <li>
                                     <a class="dropdown-item" href="#">
                                         <i class="fas fa-shopping-bag me-2 text-muted"></i>My Orders
@@ -167,12 +174,11 @@
                 </button>
 
                 <!-- Cart -->
-                <button class="btn btn-link text-dark p-0 position-relative"
-                        data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+                <a href="${pageContext.request.contextPath}/cart" class="btn btn-link text-dark p-0 position-relative">
                     <i class="fas fa-shopping-bag"></i>
                     <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark"
                           style="font-size:.6rem;">0</span>
-                </button>
+                </a>
 
                 <!-- ── Quick-access Register button (visible when logged out) ── -->
                 <c:if test="${empty sessionScope.loggedInUser}">
@@ -605,7 +611,8 @@
                     </div>
                 </div>
                 <div class="d-grid gap-2 mb-3">
-                    <button class="btn btn-dark btn-lg py-3" onclick="addToCart()">
+                    <input type="hidden" id="detail-id" value="">
+                    <button class="btn btn-dark btn-lg py-3" onclick="addToCart('${pageContext.request.contextPath}')">
                         <i class="fas fa-shopping-bag me-2"></i>Add to Bag
                     </button>
                     <button class="btn btn-outline-dark btn-lg py-3" onclick="addToWishlist()">
@@ -734,6 +741,12 @@
 
 <!-- Bootstrap 5 JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Database Products injected by Spring MVC -->
+<script>
+    // Injected by ProductController
+    var databaseProducts = ${productsJson != null ? productsJson : "[]"};
+    var contextPath = "${pageContext.request.contextPath}";
+</script>
 <!-- Your existing script.js -->
 <script src="${pageContext.request.contextPath}/js/script.js"></script>
 </body>

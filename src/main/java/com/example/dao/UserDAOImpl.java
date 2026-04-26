@@ -16,7 +16,7 @@ import java.util.List;
 /**
  * UserDAOImpl — handles all SQL operations for the "users" table.
  * 
- * Simplified to include just name, username, email, and password.
+ * Simplified to include name, username, email, password, and role.
  */
 @Repository
 public class UserDAOImpl implements UserDAO {
@@ -31,7 +31,8 @@ public class UserDAOImpl implements UserDAO {
             rs.getString("name"),
             rs.getString("username"),
             rs.getString("email"),
-            rs.getString("password")
+            rs.getString("password"),
+            rs.getString("role")
     );
 
     public UserDAOImpl(JdbcTemplate jdbcTemplate) {
@@ -41,12 +42,10 @@ public class UserDAOImpl implements UserDAO {
 
     /**
      * Initializes the table. 
-     * Added 'DROP TABLE' check to resolve 'Column FIRST_NAME not found' 500 error.
+     * Added 'DROP TABLE' check to resolve schema changes.
      */
     private void initTable() {
         try {
-            // Drop the table to ensure the new schema (with 'name' instead of first/last) is applied.
-            // This is necessary because H2 'CREATE TABLE IF NOT EXISTS' doesn't add missing columns.
             jdbcTemplate.execute("DROP TABLE IF EXISTS users");
 
             jdbcTemplate.execute(
@@ -55,9 +54,14 @@ public class UserDAOImpl implements UserDAO {
                     "name     VARCHAR(255) NOT NULL, " +
                     "username VARCHAR(30)  NOT NULL UNIQUE, " +
                     "email    VARCHAR(255) NOT NULL UNIQUE, " +
-                    "password VARCHAR(255) NOT NULL" +
+                    "password VARCHAR(255) NOT NULL, " +
+                    "role     VARCHAR(20) DEFAULT 'USER'" +
                     ")"
             );
+            
+            // Insert default admin if it doesn't exist
+            jdbcTemplate.execute("INSERT INTO users (name, username, email, password, role) SELECT 'System Admin', 'admin', 'admin@chiclook.com', 'admin123', 'ADMIN' WHERE NOT EXISTS (SELECT 1 FROM users WHERE username = 'admin')");
+
             logger.info("Users table (simplified schema) initialized successfully");
         } catch (Exception e) {
             logger.error("Failed to initialize users table: {}", e.getMessage(), e);
@@ -67,7 +71,7 @@ public class UserDAOImpl implements UserDAO {
 
     @Override
     public UserDTO save(UserDTO user) {
-        String sql = "INSERT INTO users (name, username, email, password) VALUES (?, ?, ?, ?)";
+        String sql = "INSERT INTO users (name, username, email, password, role) VALUES (?, ?, ?, ?, ?)";
         try {
             KeyHolder keyHolder = new GeneratedKeyHolder();
 
@@ -77,6 +81,7 @@ public class UserDAOImpl implements UserDAO {
                 ps.setString(2, user.getUsername());
                 ps.setString(3, user.getEmail());
                 ps.setString(4, user.getPassword());
+                ps.setString(5, user.getRole());
                 return ps;
             }, keyHolder);
 
@@ -142,8 +147,8 @@ public class UserDAOImpl implements UserDAO {
     public UserDTO update(Long id, UserDTO user) {
         try {
             int rows = jdbcTemplate.update(
-                    "UPDATE users SET name = ?, username = ?, email = ?, password = ? WHERE id = ?",
-                    user.getName(), user.getUsername(), user.getEmail(), user.getPassword(), id);
+                    "UPDATE users SET name = ?, username = ?, email = ?, password = ?, role = ? WHERE id = ?",
+                    user.getName(), user.getUsername(), user.getEmail(), user.getPassword(), user.getRole(), id);
             if (rows == 0) return null;
             user.setId(id);
             return user;

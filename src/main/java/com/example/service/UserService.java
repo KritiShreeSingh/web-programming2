@@ -12,8 +12,6 @@ import java.util.List;
 
 /**
  * Service layer between Controller and DAO.
- * 
- * Simplified to include just name, username, email, and password.
  */
 @Service
 public class UserService {
@@ -41,7 +39,10 @@ public class UserService {
             return null;
         }
 
-        UserDTO dto = new UserDTO(name, username, email, password);
+        // Hardcode a user as ADMIN for testing, e.g., if username is 'admin'
+        String role = "admin".equalsIgnoreCase(username) ? "ADMIN" : "USER";
+
+        UserDTO dto = new UserDTO(name, username, email, password, role);
         UserDTO saved = userDAO.save(dto);
         logger.info("User registered successfully with id: {}", saved.getId());
         return toUser(saved);
@@ -56,7 +57,7 @@ public class UserService {
             logger.warn("Login failed for username: {}", username);
             return null;
         }
-        logger.info("User logged in: id={}, username={}", dto.getId(), username);
+        logger.info("User logged in: id={}, username={}, role={}", dto.getId(), username, dto.getRole());
         return toUser(dto);
     }
 
@@ -73,7 +74,7 @@ public class UserService {
     }
 
     public User updateUser(Long id, User updated) {
-        UserDTO dto = new UserDTO(updated.getName(), updated.getUsername(), updated.getEmail(), updated.getPassword());
+        UserDTO dto = new UserDTO(updated.getName(), updated.getUsername(), updated.getEmail(), updated.getPassword(), updated.getRole());
         UserDTO result = userDAO.update(id, dto);
         return (result != null) ? toUser(result) : null;
     }
@@ -94,6 +95,7 @@ public class UserService {
     private User toUser(UserDTO dto) {
         User u = new User(dto.getName(), dto.getUsername(), dto.getEmail(), dto.getPassword());
         u.setId(dto.getId());
+        u.setRole(dto.getRole());
         return u;
     }
 }

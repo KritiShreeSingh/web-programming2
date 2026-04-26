@@ -35,8 +35,12 @@
         </mvc:interceptor>
     </mvc:interceptors>
 
-    <!-- Serve static resources (CSS, JS, images) from /resources/ URL path -->
-    <mvc:resources mapping="/css/**" location="/css/"/>
+    <!-- Serve static resources (CSS, JS, images) -->
+    <mvc:resources mapping="/resources/**" location="/resources/"/>
+    <mvc:resources mapping="/css/**" location="/resources/css/"/>
+    <mvc:resources mapping="/js/**" location="/resources/js/"/>
+    <mvc:resources mapping="/images/**" location="/resources/images/"/>
+    <mvc:resources mapping="/product/**" location="/product/"/>
 
     <!-- H2 DataSource - file-based database for persistence across restarts -->
     <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">

@@ -7,7 +7,7 @@ import jakarta.validation.constraints.Size;
 /**
  * User Model — represents a registered user.
  * 
- * Simplified to include just name, username, email, and password.
+ * Simplified to include name, username, email, password, and role.
  */
 public class User {
 
@@ -28,13 +28,18 @@ public class User {
     @Size(min = 8, message = "Password must be at least 8 characters")
     private String password;
 
-    public User() {}
+    private String role; // "USER" or "ADMIN"
+
+    public User() {
+        this.role = "USER";
+    }
 
     public User(String name, String username, String email, String password) {
         this.name = name;
         this.username = username;
         this.email    = email;
         this.password = password;
+        this.role = "USER";
     }
 
     // Getters and Setters
@@ -52,4 +57,7 @@ public class User {
 
     public String getPassword() { return password; }
     public void setPassword(String password) { this.password = password; }
+
+    public String getRole() { return role; }
+    public void setRole(String role) { this.role = role; }
 }
